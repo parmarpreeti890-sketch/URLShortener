@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+}
+
+.container {
+    width: 500px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #4a67d6;
+    margin-bottom: 25px;
+}
+
+form div {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4a67d6;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4a67d6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #354fb5;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+#shortend-urls {
+    list-style: none;
+}
+
+#shortend-urls li {
+    background-color: #f2f4f8;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    word-break: break-all;
+}
+
+#shortend-urls a {
+    color: #4a67d6;
+    text-decoration: none;
+}
+
+#shortend-urls a:hover {
+    text-decoration: underline;
+}
